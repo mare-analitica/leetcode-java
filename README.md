@@ -53,6 +53,10 @@ A lista [EXERCICIOS.md](EXERCICIOS.md) tem mais de 50 problemas por padrão, com
 
 Faça cada exercício num pacote seu (`br.com.mareanalitica.leetcode.pratica`, por exemplo), com um teste antes da solução.
 
+## A API com Spring Boot
+
+A pasta [api](api/README.md) é um projeto à parte, da aula 19: o Two Sum atrás de um endpoint REST, com validação, histórico num banco em memória (JPA e Hibernate) e testes. Abra a pasta `api` sozinha no IntelliJ.
+
 ## Usando um agente de IA
 
 O arquivo [AGENTS.md](AGENTS.md) diz a um agente de IA como trabalhar neste projeto: o que ele pode mudar, o que ele não pode mudar e o que precisa estar verde antes de dizer que terminou. O `CLAUDE.md` só importa esse arquivo, para o Claude Code ler as mesmas regras.

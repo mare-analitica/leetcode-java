@@ -4,7 +4,7 @@ Este é um projeto de estudo. Quem pede a mudança está aprendendo, então expl
 
 ## O projeto
 
-- Java 25, Maven, JUnit 6. Sem outras dependências.
+- Java 25, Maven, JUnit 6. Sem outras dependências na raiz.
 - Um pacote por padrão em `src/main/java/br/com/mareanalitica/leetcode/`, um teste por pacote em `src/test/java/`.
 - `comum/ListNode` e `comum/TreeNode` são os nós do LeetCode. Não mude a forma deles.
 
@@ -25,3 +25,12 @@ Este é um projeto de estudo. Quem pede a mudança está aprendendo, então expl
 
 - Não reescreva soluções que já passam só por estilo.
 - Não cole o enunciado do LeetCode nos arquivos; ponha o link.
+
+## A pasta `api/`
+
+É outro projeto Maven, com Spring Boot (aula 19). As regras acima valem para a raiz; dentro de `api/`:
+
+- Dependências só pelos starters do Spring Boot, sem versão no `pom.xml`: quem fixa as versões é o `spring-boot-starter-parent`.
+- Toda rota nova ganha um teste em `TwoSumControllerTest` ou num teste parecido, inclusive para a entrada inválida.
+- Não devolva entidades JPA no JSON; use um `record` de resposta.
+- Antes de dizer que terminou, `./mvnw test` precisa passar dentro de `api/`.
